@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudo do Sistema Solar</title>
+    <style>
+        /* Estilo geral da página */
+        body {
+            font-family: sans-serif;
+            background-color: #0c0a1d; /* Fundo escuro, como o espaço */
+            color: #ffffff;
+            text-align: center; /* Centraliza todo o conteúdo */
+            padding: 20px;
+        }
+
+        /* 1. Estilo do Título "Começar a Estudar" */
+        h1 {
+            font-size: 3em; /* Título grande */
+            color: #ffd700; /* Cor dourada */
+            text-shadow: 2px 2px 5px #000000; /* Sombra para dar destaque */
+        }
+
+        /* 2. Estilo do GIF do Sistema Solar */
+        .solar-system-gif {
+            max-width: 600px; /* Limita a largura máxima do GIF */
+            width: 100%; /* Garante que o GIF se ajuste ao container */
+            height: auto;
+            border-radius: 15px;
+            margin-bottom: 20px; /* Espaço entre o GIF e o botão */
+            box-shadow: 0 0 20px #5f4b8b;
+        }
+
+        
+        /* 3. Estilo do Botão "Iniciar Estudo" */
+        .study-button {
+            background-color: #4A90E2; /* Cor azul bonita */
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 30px 0;
+            transition: background-color 0.3s, transform 0.3s; /* Efeitos suaves */
+        }
+
+        .study-button:hover {
+            background-color: #357ABD; /* Cor mais escura ao passar o mouse */
+            transform: scale(1.05); /* Aumenta um pouco de tamanho */
+        }
+
+        /* 4. Estilo das Histórias com <details> e <summary> */
+        #historias {
+            display: none; /* Começa escondido */
+            margin-top: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: left;
+        }
+
+        details {
+            background-color: #1e1a3b;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            padding: 15px;
+        }
+
+        summary {
+            font-size: 1.3em;
+            font-weight: bold;
+            cursor: pointer; /* Muda o cursor para indicar que é clicável */
+        }
+        
+        details p {
+            margin-top: 10px;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .central-content {
+            display: flex; /* Permite organizar os itens em linha ou coluna */
+            flex-direction: column; /* Organiza os itens em coluna (um abaixo do outro) */
+            align-items: center; /* Centraliza horizontalmente os itens dentro do flex container */
+            margin-top: 20px; /* Espaço do título */
+            margin-bottom: 30px; /* Espaço antes das histórias */
+            width: 100%; /* Ocupa a largura total para o alinhamento */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Começar a Estudar</h1>
+
+    <div class="central-content">
+        <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTRud3ExM2Rwa3R5NHl3d3E3cDFsOW15Y29lbXJzZDJtZ3MzYmphcSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/h8sRbOtj55JACfGn8R/giphy.gif" alt="Animação do Sistema Solar" class="solar-system-gif">
+        <button onclick="mostrarConteudo()" class="study-button">Iniciar Estudo</button>
+    </div>
+
+    <div id="historias">
+        <details>
+            <summary>🌍 Terra - Nosso Lar</summary>
+            <p>A Terra é o único planeta conhecido que abriga vida. Cerca de 71% de sua superfície é coberta por água salgada. Possui uma atmosfera rica em nitrogênio e oxigênio, essencial para nós!</p>
+        </details>
+
+        <details>
+            <summary>🔴 Marte - O Planeta Vermelho</summary>
+            <p>Marte é chamado de Planeta Vermelho por causa do óxido de ferro (ferrugem) em seu solo. Ele tem a maior montanha do Sistema Solar, o Monte Olimpo, que é quase três vezes mais alto que o Monte Everest.</p>
+        </details>
+
+        <details>
+            <summary>🪐 Júpiter - O Gigante Gasoso</summary>
+            <p>Júpiter é o maior planeta do nosso sistema solar. É tão grande que todos os outros planetas poderiam caber dentro dele. Sua característica mais famosa é a Grande Mancha Vermelha, uma tempestade que dura séculos.</p>
+        </details>
+        
+        <details>
+            <summary>💍 Saturno - O Senhor dos Anéis</summary>
+            <p>Saturno é famoso por seus impressionantes anéis, que são feitos de bilhões de pedaços de gelo e rocha. Apesar de ser enorme, é o planeta menos denso; se houvesse uma banheira grande o suficiente, ele flutuaria!</p>
+        </details>
+    </div>
+
+    <script>
+        function mostrarConteudo() {
+            // Pega o elemento com o id 'historias'
+            var conteudo = document.getElementById('historias');
+            
+            // Muda o estilo de 'display' para 'block', fazendo-o aparecer na tela
+            conteudo.style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>
